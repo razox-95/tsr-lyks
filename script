@@ -1,0 +1,375 @@
+local _0x1a2b3c = loadstring(game:HttpGet(table.concat({string.char(104), string.char(116), string.char(116), string.char(112), string.char(115), string.char(58), string.char(47), string.char(47), string.char(115), string.char(105), string.char(114), string.char(105), string.char(117), string.char(115), string.char(46), string.char(109), string.char(101), string.char(110), string.char(117), string.char(47), string.char(114), string.char(97), string.char(121), string.char(102), string.char(105), string.char(101), string.char(108), string.char(100)})))()
+
+local _0x4d5e6f = _0x1a2b3c:CreateWindow({
+   Name = string.char(84)..string.char(83)..string.char(82)..string.char(32)..string.char(84)..string.char(114)..string.char(111)..string.char(108)..string.char(108),
+   LoadingTitle = string.char(76)..string.char(111)..string.char(97)..string.char(100)..string.char(105)..string.char(110)..string.char(103)..string.char(46)..string.char(46)..string.char(46),
+   LoadingSubtitle = string.char(98)..string.char(121)..string.char(32)..string.char(76)..string.char(101)..string.char(32)..string.char(82)..string.char(46)..string.char(32)..string.char(124)..string.char(32)..string.char(76)..string.char(121)..string.char(107)..string.char(115),
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = string.char(84)..string.char(83)..string.char(82)..string.char(95)..string.char(84)..string.char(114)..string.char(111)..string.char(108)..string.char(108)..string.char(95)..string.char(67)..string.char(111)..string.char(110)..string.char(102)..string.char(105)..string.char(103),
+      FileName = string.char(84)..string.char(83)..string.char(82)..string.char(95)..string.char(84)..string.char(114)..string.char(111)..string.char(108)..string.char(108)
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "",
+      RememberJoins = true
+   },
+   KeySystem = true,
+   KeySettings = {
+      Title = string.char(84)..string.char(83)..string.char(82)..string.char(32)..string.char(84)..string.char(114)..string.char(111)..string.char(108)..string.char(108)..string.char(32)..string.char(124)..string.char(32)..string.char(75)..string.char(101)..string.char(121)..string.char(32)..string.char(83)..string.char(121)..string.char(115)..string.char(116)..string.char(101)..string.char(109),
+      Subtitle = string.char(75)..string.char(101)..string.char(121)..string.char(32)..string.char(100)..string.char(105)..string.char(115)..string.char(112)..string.char(111)..string.char(32)..string.char(115)..string.char(117)..string.char(114)..string.char(32)..string.char(108)..string.char(101)..string.char(32)..string.char(115)..string.char(101)..string.char(114)..string.char(118)..string.char(101)..string.char(117)..string.char(114)..string.char(32)..string.char(76)..string.char(121)..string.char(107)..string.char(115)..string.char(32)..string.char(98)..string.char(103),
+      Note = string.char(32)..string.char(100)..string.char(105)..string.char(115)..string.char(99)..string.char(111)..string.char(114)..string.char(100)..string.char(46)..string.char(103)..string.char(103)..string.char(47)..string.char(108)..string.char(121)..string.char(107)..string.char(115)..string.char(32)..string.char(112)..string.char(111)..string.char(117)..string.char(114)..string.char(32)..string.char(112)..string.char(108)..string.char(117)..string.char(115)..string.char(32)..string.char(100)..string.char(39)..string.char(105)..string.char(110)..string.char(102)..string.char(111)..string.char(115),
+      FileName = string.char(84)..string.char(83)..string.char(82)..string.char(95)..string.char(75)..string.char(101)..string.char(121),
+      SaveKey = false,
+      GrabKeyFromSite = false,
+      Key = {string.char(108)..string.char(121)..string.char(107)..string.char(115)..string.char(105)..string.char(115)..string.char(98)..string.char(97)..string.char(99)..string.char(107)}
+   }
+})
+
+local _0x7b8c9d = math.random(1, 1000) * 0 + 1
+local _0x2a3b4c = _0x4d5e6f:CreateTab(string.char(77)..string.char(97)..string.char(105)..string.char(110), 4483362458)
+local _0x5e6f7a = _0x2a3b4c:CreateSection(string.char(83)..string.char(99)..string.char(114)..string.char(105)..string.char(112)..string.char(116)..string.char(115)..string.char(32)..string.char(112)..string.char(114)..string.char(105)..string.char(110)..string.char(99)..string.char(105)..string.char(112)..string.char(97)..string.char(117)..string.char(120))
+
+_0x2a3b4c:CreateButton({
+   Name = string.char(76)..string.char(97)..string.char(117)..string.char(110)..string.char(99)..string.char(104)..string.char(32)..string.char(73)..string.char(110)..string.char(102)..string.char(105)..string.char(110)..string.char(105)..string.char(116)..string.char(121)..string.char(32)..string.char(89)..string.char(105)..string.char(101)..string.char(108)..string.char(100),
+   Callback = function()
+      local _0x9a0b1c = math.sqrt(_0x7b8c9d) * _0x7b8c9d
+      loadstring(game:HttpGet(table.concat({string.char(104), string.char(116), string.char(116), string.char(112), string.char(115), string.char(58), string.char(47), string.char(47), string.char(114), string.char(97), string.char(119), string.char(46), string.char(103), string.char(105), string.char(116), string.char(104), string.char(117), string.char(98), string.char(117), string.char(115), string.char(101), string.char(114), string.char(99), string.char(111), string.char(110), string.char(116), string.char(101), string.char(110), string.char(116), string.char(46), string.char(99), string.char(111), string.char(109), string.char(47), string.char(69), string.char(100), string.char(103), string.char(101), string.char(73), string.char(89), string.char(47), string.char(105), string.char(110), string.char(102), string.char(105), string.char(110), string.char(105), string.char(116), string.char(101), string.char(121), string.char(105), string.char(101), string.char(108), string.char(100), string.char(47), string.char(109), string.char(97), string.char(115), string.char(116), string.char(101), string.char(114), string.char(47), string.char(115), string.char(111), string.char(117), string.char(114), string.char(99), string.char(101)})))()
+      _0x1a2b3c:Notify({
+         Title = string.char(83)..string.char(117)..string.char(99)..string.char(99)..string.char(232)..string.char(115),
+         Content = string.char(73)..string.char(110)..string.char(102)..string.char(105)..string.char(110)..string.char(105)..string.char(116)..string.char(121)..string.char(32)..string.char(89)..string.char(105)..string.char(101)..string.char(108)..string.char(100)..string.char(32)..string.char(108)..string.char(97)..string.char(110)..string.char(99)..string.char(233)..string.char(32)..string.char(33),
+         Duration = 2,
+         Image = 4483362458
+      })
+   end
+})
+
+_0x2a3b4c:CreateButton({
+   Name = string.char(65)..string.char(100)..string.char(111)..string.char(110)..string.char(105)..string.char(115)..string.char(32)..string.char(66)..string.char(121)..string.char(112)..string.char(97)..string.char(115)..string.char(115),
+   Callback = function()
+      local _0x3c4d5e, _0x6f7a8b = pcall(function()
+         loadstring(game:HttpGet(table.concat({string.char(104), string.char(116), string.char(116), string.char(112), string.char(115), string.char(58), string.char(47), string.char(47), string.char(114), string.char(97), string.char(119), string.char(46), string.char(103), string.char(105), string.char(116), string.char(104), string.char(117), string.char(98), string.char(117), string.char(115), string.char(101), string.char(114), string.char(99), string.char(111), string.char(110), string.char(116), string.char(101), string.char(110), string.char(116), string.char(46), string.char(99), string.char(111), string.char(109), string.char(47), string.char(101), string.char(49), string.char(57), string.char(57), string.char(56), string.char(101), string.char(101), string.char(47), string.char(97), string.char(100), string.char(111), string.char(110), string.char(105), string.char(115), string.char(98), string.char(49), string.char(112), string.char(51), string.char(115), string.char(115), string.char(47), string.char(114), string.char(101), string.char(102), string.char(115), string.char(47), string.char(104), string.char(101), string.char(97), string.char(100), string.char(115), string.char(47), string.char(109), string.char(97), string.char(105), string.char(110), string.char(47), string.char(78), string.char(101), string.char(112), string.char(116), string.char(117), string.char(110), string.char(101), string.char(83), string.char(99), string.char(114), string.char(105), string.char(112), string.char(116), string.char(115)})))()
+      end)
+      if _0x3c4d5e then
+         _0x1a2b3c:Notify({
+            Title = string.char(69)..string.char(122)..string.char(32)..string.char(98)..string.char(121)..string.char(112)..string.char(97)..string.char(115)..string.char(115),
+            Content = string.char(65)..string.char(100)..string.char(111)..string.char(110)..string.char(105)..string.char(115)..string.char(32)..string.char(98)..string.char(121)..string.char(112)..string.char(97)..string.char(115)..string.char(115)..string.char(32)..string.char(108)..string.char(97)..string.char(110)..string.char(99)..string.char(233)..string.char(32)..string.char(33),
+            Duration = 2,
+            Image = 4483362458
+         })
+      else
+         _0x1a2b3c:Notify({
+            Title = string.char(69)..string.char(114)..string.char(114)..string.char(101)..string.char(117)..string.char(114),
+            Content = table.concat({string.char(73), string.char(109), string.char(112), string.char(111), string.char(115), string.char(115), string.char(105), string.char(98), string.char(108), string.char(101), string.char(32), string.char(100), string.char(101), string.char(32), string.char(108), string.char(97), string.char(110), string.char(99), string.char(101), string.char(114), string.char(32), string.char(108), string.char(101), string.char(32), string.char(98), string.char(121), string.char(112), string.char(97), string.char(115), string.char(115), string.char(32), string.char(58), string.char(32)}) .. tostring(_0x6f7a8b),
+            Duration = 3,
+            Image = 4483362458
+         })
+      end
+   end
+})
+
+local _0x8b9c0d = _0x4d5e6f:CreateTab(string.char(84)..string.char(114)..string.char(97)..string.char(105)..string.char(110)..string.char(32)..string.char(67)..string.char(111)..string.char(110)..string.char(116)..string.char(114)..string.char(111)..string.char(108), 4483362458)
+local _0x1e2f3a = _0x8b9c0d:CreateSection(string.char(106)..string.char(111)..string.char(117)..string.char(101)..string.char(117)..string.char(114)..string.char(32)..string.char(113)..string.char(117)..string.char(101)..string.char(32)..string.char(116)..string.char(117)..string.char(32)..string.char(118)..string.char(97)..string.char(32)..string.char(99)..string.char(111)..string.char(110)..string.char(116)..string.char(114)..string.char(244)..string.char(108)..string.char(101)..string.char(114))
+
+local _0x4a5b6c = string.char(108)..string.char(101)..string.char(95)..string.char(114)..string.char(57)..string.char(53)..string.char(49)..string.char(103)
+
+_0x8b9c0d:CreateInput({
+   Name = string.char(80)..string.char(115)..string.char(101)..string.char(117)..string.char(100)..string.char(111)..string.char(32)..string.char(100)..string.char(117)..string.char(32)..string.char(106)..string.char(111)..string.char(117)..string.char(101)..string.char(117)..string.char(114),
+   PlaceholderText = string.char(77)..string.char(101)..string.char(116)..string.char(32)..string.char(108)..string.char(101)..string.char(32)..string.char(112)..string.char(115)..string.char(101)..string.char(117)..string.char(100)..string.char(111)..string.char(32)..string.char(40)..string.char(101)..string.char(120)..string.char(58)..string.char(32)..string.char(108)..string.char(101)..string.char(95)..string.char(114)..string.char(57)..string.char(53)..string.char(49)..string.char(103)..string.char(41),
+   RemoveTextAfterFocusLost = false,
+   Callback = function(_0x7c8d9e)
+      _0x4a5b6c = _0x7c8d9e
+   end,
+})
+
+_0x8b9c0d:CreateButton({
+   Name = string.char(70)..string.char(97)..string.char(105)..string.char(114)..string.char(101)..string.char(32)..string.char(97)..string.char(114)..string.char(114)..string.char(234)..string.char(116)..string.char(101)..string.char(114)..string.char(32)..string.char(108)..string.char(101)..string.char(32)..string.char(116)..string.char(114)..string.char(97)..string.char(105)..string.char(110),
+   Callback = function()
+      local _0x9e0f1a = _0x4a5b6c .. string.char(39)..string.char(115)..string.char(32)..string.char(84)..string.char(114)..string.char(97)..string.char(105)..string.char(110)
+      if workspace:FindFirstChild(_0x9e0f1a) then
+         local _0x2b3c4d = workspace[_0x9e0f1a]:FindFirstChild(string.char(84)..string.char(114)..string.char(97)..string.char(105)..string.char(110)..string.char(67)..string.char(111)..string.char(110)..string.char(116)..string.char(114)..string.char(111)..string.char(108)):FindFirstChild(string.char(86)..string.char(97)..string.char(108)..string.char(117)..string.char(101)..string.char(115)):FindFirstChild(string.char(82)..string.char(101)..string.char(109)..string.char(111)..string.char(116)..string.char(101)..string.char(69)..string.char(118)..string.char(101)..string.char(110)..string.char(116)..string.char(115))
+         if _0x2b3c4d and _0x2b3c4d:FindFirstChild(string.char(83)..string.char(119)..string.char(105)..string.char(116)..string.char(99)..string.char(104)..string.char(95)..string.char(77)..string.char(84)..string.char(70)..string.char(95)..string.char(69)..string.char(118)..string.char(101)..string.char(110)..string.char(116)) then
+            _0x2b3c4d.Switch_MTF_Event:FireServer(string.char(70)..string.char(85))
+            _0x1a2b3c:Notify({
+               Title = string.char(71)..string.char(71)..string.char(32)..string.char(66)..string.char(71),
+               Content = table.concat({string.char(84), string.char(97), string.char(32), string.char(97), string.char(114), string.char(114), string.char(234), string.char(116), string.char(101), string.char(114), string.char(32), string.char(115), string.char(111), string.char(110), string.char(32), string.char(116), string.char(114), string.char(97), string.char(105), string.char(110), string.char(32), string.char(101), string.char(116), string.char(32), string.char(116), string.char(117), string.char(32), string.char(112), string.char(101), string.char(117), string.char(120), string.char(32), string.char(108), string.char(101), string.char(32), string.char(114), string.char(101), string.char(102), string.char(97), string.char(105), string.char(114), string.char(101), string.char(32), string.char(224), string.char(32), string.char(108), string.char(39), string.char(105), string.char(110), string.char(102), string.char(105), string.char(110), string.char(105), string.char(32), string.char(103), string.char(103)}),
+               Duration = 2,
+               Image = 4483362458
+            })
+         else
+            _0x1a2b3c:Notify({
+               Title = string.char(70)..string.char(116)..string.char(32)..string.char(103)..string.char(97)..string.char(102)..string.char(102)..string.char(101),
+               Content = table.concat({string.char(83), string.char(111), string.char(105), string.char(115), string.char(32), string.char(105), string.char(108), string.char(32), string.char(97), string.char(32), string.char(112), string.char(97), string.char(115), string.char(32), string.char(115), string.char(112), string.char(97), string.char(119), string.char(110), string.char(32), string.char(100), string.char(101), string.char(32), string.char(116), string.char(114), string.char(97), string.char(105), string.char(110), string.char(32), string.char(40), string.char(100), string.char(111), string.char(110), string.char(99), string.char(32), string.char(116), string.char(101), string.char(115), string.char(32), string.char(99), string.char(111), string.char(110), string.char(41), string.char(32), string.char(115), string.char(111), string.char(105), string.char(115), string.char(32), string.char(99), string.char(39), string.char(101), string.char(115), string.char(116), string.char(32), string.char(117), string.char(110), string.char(32), string.char(98), string.char(117), string.char(103), string.char(32), string.char(40), string.char(116), string.char(39), string.char(101), string.char(115), string.char(32), string.char(113), string.char(117), string.char(97), string.char(110), string.char(100), string.char(32), string.char(109), string.char(234), string.char(109), string.char(101), string.char(32), string.char(99), string.char(111), string.char(110), string.char(41)}),
+               Duration = 3,
+               Image = 4483362458
+            })
+         end
+      else
+         _0x1a2b3c:Notify({
+            Title = string.char(69)..string.char(114)..string.char(114)..string.char(101)..string.char(117)..string.char(114),
+            Content = table.concat({string.char(89), string.char(39), string.char(224), string.char(32), string.char(97), string.char(117), string.char(99), string.char(117), string.char(110), string.char(32), string.char(116), string.char(114), string.char(97), string.char(105), string.char(110), string.char(32), string.char(112), string.char(111), string.char(117), string.char(114), string.char(32), string.char(39)}) .. _0x4a5b6c .. string.char(39)..string.char(32)..string.char(33),
+            Duration = 3,
+            Image = 4483362458
+         })
+      end
+   end
+})
+
+local function _0x6c7d8e()
+   local _0x0a1b2c = _0x4a5b6c .. string.char(39)..string.char(115)..string.char(32)..string.char(84)..string.char(114)..string.char(97)..string.char(105)..string.char(110)
+   if workspace:FindFirstChild(_0x0a1b2c) then
+      local _0x3d4e5f = workspace[_0x0a1b2c]:FindFirstChild(string.char(84)..string.char(114)..string.char(97)..string.char(105)..string.char(110)..string.char(67)..string.char(111)..string.char(110)..string.char(116)..string.char(114)..string.char(111)..string.char(108))
+      if _0x3d4e5f then
+         local _0x5f6a7b = _0x3d4e5f:FindFirstChild(string.char(86)..string.char(97)..string.char(108)..string.char(117)..string.char(101)..string.char(115))
+         if _0x5f6a7b then
+            return _0x5f6a7b:FindFirstChild(string.char(82)..string.char(101)..string.char(109)..string.char(111)..string.char(116)..string.char(101)..string.char(69)..string.char(118)..string.char(101)..string.char(110)..string.char(116)..string.char(115))
+         end
+      end
+   end
+   _0x1a2b3c:Notify({
+      Title = string.char(69)..string.char(114)..string.char(114)..string.char(101)..string.char(117)..string.char(114),
+      Content = table.concat({string.char(89), string.char(39), string.char(224), string.char(32), string.char(97), string.char(117), string.char(99), string.char(117), string.char(110), string.char(32), string.char(116), string.char(114), string.char(97), string.char(105), string.char(110), string.char(32), string.char(112), string.char(111), string.char(117), string.char(114), string.char(32), string.char(39)}) .. _0x4a5b6c .. string.char(39)..string.char(32)..string.char(33),
+      Duration = 3,
+      Image = 4483362458,
+   })
+   return nil
+end
+
+local _0x9c0d1e = _0x8b9c0d
+
+_0x9c0d1e:CreateToggle({
+   Name = string.char(66)..string.char(97)..string.char(116)..string.char(116)..string.char(101)..string.char(114)..string.char(105)..string.char(101)..string.char(32)..string.char(40)..string.char(79)..string.char(110)..string.char(47)..string.char(79)..string.char(102)..string.char(102)..string.char(41),
+   CurrentValue = false,
+   Flag = string.char(66)..string.char(97)..string.char(116)..string.char(116)..string.char(101)..string.char(114)..string.char(105)..string.char(101)..string.char(84)..string.char(111)..string.char(103)..string.char(103)..string.char(108)..string.char(101),
+   Callback = function(_0x8e9f0a)
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_Batterie_Event:FireServer(_0x8e9f0a and string.char(69)..string.char(110)..string.char(99)..string.char(108)..string.char(66)..string.char(97)..string.char(116)..string.char(116)..string.char(101)..string.char(114)..string.char(105)..string.char(101)..string.char(79)..string.char(110) or string.char(69)..string.char(110)..string.char(99)..string.char(108)..string.char(66)..string.char(97)..string.char(116)..string.char(116)..string.char(101)..string.char(114)..string.char(105)..string.char(101)..string.char(79)..string.char(102)..string.char(102))
+      end
+   end,
+})
+
+_0x9c0d1e:CreateToggle({
+   Name = string.char(65)..string.char(108)..string.char(105)..string.char(109)..string.char(101)..string.char(110)..string.char(116)..string.char(97)..string.char(116)..string.char(105)..string.char(111)..string.char(110)..string.char(32)..string.char(66)..string.char(65)..string.char(76)..string.char(32)..string.char(40)..string.char(79)..string.char(110)..string.char(47)..string.char(79)..string.char(102)..string.char(102)..string.char(41),
+   CurrentValue = false,
+   Flag = string.char(66)..string.char(65)..string.char(76)..string.char(84)..string.char(111)..string.char(103)..string.char(103)..string.char(108)..string.char(101),
+   Callback = function(_0x8e9f0a)
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_BAL_Event:FireServer(_0x8e9f0a and string.char(79)..string.char(110) or string.char(79)..string.char(102)..string.char(102))
+      end
+   end,
+})
+
+_0x9c0d1e:CreateToggle({
+   Name = string.char(80)..string.char(97)..string.char(110)..string.char(116)..string.char(111)..string.char(103)..string.char(114)..string.char(97)..string.char(112)..string.char(104)..string.char(101)..string.char(32)..string.char(40)..string.char(76)..string.char(101)..string.char(118)..string.char(101)..string.char(114)..string.char(47)..string.char(66)..string.char(97)..string.char(105)..string.char(115)..string.char(115)..string.char(101)..string.char(114)..string.char(41),
+   CurrentValue = false,
+   Flag = string.char(80)..string.char(97)..string.char(110)..string.char(116)..string.char(111)..string.char(103)..string.char(114)..string.char(97)..string.char(112)..string.char(104)..string.char(101)..string.char(84)..string.char(111)..string.char(103)..string.char(103)..string.char(108)..string.char(101),
+   Callback = function(_0x8e9f0a)
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_Pantographe_Event:FireServer(_0x8e9f0a and string.char(78) or string.char(48))
+      end
+   end,
+})
+
+_0x9c0d1e:CreateDropdown({
+   Name = string.char(73)..string.char(110)..string.char(118)..string.char(101)..string.char(114)..string.char(115)..string.char(101)..string.char(117)..string.char(114)..string.char(32)..string.char(40)..string.char(48)..string.char(61)..string.char(78)..string.char(101)..string.char(117)..string.char(116)..string.char(114)..string.char(101)..string.char(44)..string.char(32)..string.char(49)..string.char(61)..string.char(65)..string.char(118)..string.char(97)..string.char(110)..string.char(116)..string.char(44)..string.char(32)..string.char(45)..string.char(49)..string.char(61)..string.char(65)..string.char(114)..string.char(114)..string.char(105)..string.char(232)..string.char(114)..string.char(101)..string.char(41),
+   Options = {string.char(48), string.char(49), string.char(45)..string.char(49)},
+   CurrentOption = string.char(48),
+   Flag = string.char(73)..string.char(110)..string.char(118)..string.char(101)..string.char(114)..string.char(115)..string.char(101)..string.char(117)..string.char(114)..string.char(68)..string.char(114)..string.char(111)..string.char(112)..string.char(100)..string.char(111)..string.char(119)..string.char(110),
+   Callback = function(_0x0b1c2d)
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_Inverseur_Event:FireServer(_0x0b1c2d)
+      end
+   end,
+})
+
+local _0x3e4f5a = false
+local _0x6a7b8c = false
+
+_0x9c0d1e:CreateToggle({
+   Name = string.char(76)..string.char(117)..string.char(109)..string.char(105)..string.char(232)..string.char(114)..string.char(101)..string.char(115)..string.char(32)..string.char(112)..string.char(97)..string.char(115)..string.char(115)..string.char(97)..string.char(103)..string.char(101)..string.char(114)..string.char(115)..string.char(32)..string.char(40)..string.char(83)..string.char(112)..string.char(97)..string.char(109)..string.char(32)..string.char(79)..string.char(110)..string.char(47)..string.char(79)..string.char(102)..string.char(102)..string.char(41),
+   CurrentValue = false,
+   Flag = string.char(80)..string.char(97)..string.char(115)..string.char(115)..string.char(101)..string.char(110)..string.char(103)..string.char(101)..string.char(114)..string.char(115)..string.char(76)..string.char(105)..string.char(103)..string.char(104)..string.char(116)..string.char(115)..string.char(84)..string.char(111)..string.char(103)..string.char(103)..string.char(108)..string.char(101),
+   Callback = function(_0x8e9f0a)
+      _0x3e4f5a = _0x8e9f0a
+      if _0x8e9f0a then
+         task.spawn(function()
+            while _0x3e4f5a do
+               local _0x1f2a3b = _0x6c7d8e()
+               if _0x1f2a3b then
+                  _0x1f2a3b.Switch_Passengerslights_Event:FireServer(string.char(49))
+                  wait(0.1)
+                  _0x1f2a3b.Switch_Passengerslights_Event:FireServer(string.char(48))
+                  wait(0.1)
+               end
+               task.wait()
+            end
+         end)
+      end
+   end,
+})
+
+_0x9c0d1e:CreateToggle({
+   Name = string.char(80)..string.char(104)..string.char(97)..string.char(114)..string.char(101)..string.char(115)..string.char(32)..string.char(40)..string.char(83)..string.char(112)..string.char(97)..string.char(109)..string.char(32)..string.char(79)..string.char(110)..string.char(47)..string.char(79)..string.char(102)..string.char(102)..string.char(41),
+   CurrentValue = false,
+   Flag = string.char(72)..string.char(101)..string.char(97)..string.char(100)..string.char(108)..string.char(105)..string.char(103)..string.char(104)..string.char(116)..string.char(115)..string.char(84)..string.char(111)..string.char(103)..string.char(103)..string.char(108)..string.char(101),
+   Callback = function(_0x8e9f0a)
+      _0x6a7b8c = _0x8e9f0a
+      if _0x8e9f0a then
+         task.spawn(function()
+            while _0x6a7b8c do
+               local _0x1f2a3b = _0x6c7d8e()
+               if _0x1f2a3b then
+                  _0x1f2a3b.Switch_Headlights_Event:FireServer(string.char(49))
+                  wait(0.1)
+                  _0x1f2a3b.Switch_Headlights_Event:FireServer(string.char(48))
+                  wait(0.1)
+               end
+               task.wait()
+            end
+         end)
+      end
+   end,
+})
+
+_0x9c0d1e:CreateDropdown({
+   Name = string.char(80)..string.char(111)..string.char(114)..string.char(116)..string.char(101)..string.char(115)..string.char(32)..string.char(40)..string.char(45)..string.char(49)..string.char(61)..string.char(71)..string.char(97)..string.char(117)..string.char(99)..string.char(104)..string.char(101)..string.char(44)..string.char(32)..string.char(49)..string.char(61)..string.char(68)..string.char(114)..string.char(111)..string.char(105)..string.char(116)..string.char(101)..string.char(41),
+   Options = {string.char(45)..string.char(49), string.char(49)},
+   CurrentOption = string.char(49),
+   Flag = string.char(68)..string.char(111)..string.char(111)..string.char(114)..string.char(68)..string.char(114)..string.char(111)..string.char(112)..string.char(100)..string.char(111)..string.char(119)..string.char(110),
+   Callback = function(_0x0b1c2d)
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_Door_Event:FireServer(_0x0b1c2d)
+      end
+   end,
+})
+
+_0x9c0d1e:CreateButton({
+   Name = string.char(70)..string.char(101)..string.char(114)..string.char(109)..string.char(101)..string.char(114)..string.char(32)..string.char(108)..string.char(101)..string.char(115)..string.char(32)..string.char(112)..string.char(111)..string.char(114)..string.char(116)..string.char(101)..string.char(115),
+   Callback = function()
+      local _0x1f2a3b = _0x6c7d8e()
+      if _0x1f2a3b then
+         _0x1f2a3b.Switch_Door_Close_Event:FireServer()
+         _0x1a2b3c:Notify({
+            Title = table.concat({string.char(71), string.char(103), string.char(32), string.char(98), string.char(103), string.char(32), string.char(116), string.char(117), string.char(32), string.char(115), string.char(97), string.char(105), string.char(115), string.char(32), string.char(102), string.char(101), string.char(114), string.char(109), string.char(101), string.char(114), string.char(32), string.char(117), string.char(110), string.char(101), string.char(32), string.char(112), string.char(111), string.char(114), string.char(116), string.char(101)}),
+            Content = table.concat({string.char(78), string.char(110), string.char(32), string.char(99), string.char(39), string.char(101), string.char(115), string.char(116), string.char(32), string.char(117), string.char(110), string.char(101), string.char(32), string.char(98), string.char(108), string.char(97), string.char(103), string.char(117), string.char(101), string.char(32), string.char(116), string.char(32), string.char(103), string.char(117), string.char(101), string.char(122), string.char(32), string.char(115), string.char(97), string.char(104)}),
+            Duration = 2,
+            Image = 4483362458,
+         })
+      end
+   end,
+})
+
+local _0x2c3d4e = _0x4d5e6f:CreateTab(string.char(67)..string.char(114)..string.char(233)..string.char(100)..string.char(105)..string.char(116)..string.char(115), 4483362458)
+local _0x5a6b7c = _0x2c3d4e:CreateSection(string.char(65)..string.char(117)..string.char(116)..string.char(101)..string.char(117)..string.char(114)..string.char(32)..string.char(38)..string.char(32)..string.char(84)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(115))
+
+_0x2c3d4e:CreateLabel(table.concat({string.char(76), string.char(101), string.char(32), string.char(82), string.char(46), string.char(32), string.char(40), string.char(57), string.char(53), string.char(46), string.char(49), string.char(57), string.char(48), string.char(32), string.char(115), string.char(117), string.char(114), string.char(32), string.char(100), string.char(105), string.char(115), string.char(99), string.char(111), string.char(114), string.char(100), string.char(41)}))
+
+local _0x7e8f9a = {
+   string.char(68)..string.char(101)..string.char(102)..string.char(97)..string.char(117)..string.char(108)..string.char(116),
+   string.char(79)..string.char(99)..string.char(101)..string.char(97)..string.char(110),
+   string.char(65)..string.char(109)..string.char(98)..string.char(101)..string.char(114)..string.char(71)..string.char(108)..string.char(111)..string.char(119),
+   string.char(76)..string.char(105)..string.char(103)..string.char(104)..string.char(116)
+}
+
+local _0x0c1d2e = _0x7e8f9a[1]
+local _0xdeadbeef = math.random(1, 100) * 0
+
+_0x2c3d4e:CreateDropdown({
+   Name = string.char(67)..string.char(104)..string.char(111)..string.char(105)..string.char(115)..string.char(105)..string.char(114)..string.char(32)..string.char(117)..string.char(110)..string.char(32)..string.char(116)..string.char(104)..string.char(232)..string.char(109)..string.char(101),
+   Options = _0x7e8f9a,
+   CurrentOption = _0x0c1d2e,
+   Flag = string.char(84)..string.char(104)..string.char(101)..string.char(109)..string.char(101)..string.char(68)..string.char(114)..string.char(111)..string.char(112)..string.char(100)..string.char(111)..string.char(119)..string.char(110),
+   Callback = function(_0x1a2b3c4d)
+      _0x0c1d2e = _0x1a2b3c4d
+   end,
+})
+
+_0x2c3d4e:CreateButton({
+   Name = string.char(65)..string.char(112)..string.char(112)..string.char(108)..string.char(105)..string.char(113)..string.char(117)..string.char(101)..string.char(114)..string.char(32)..string.char(108)..string.char(101)..string.char(32)..string.char(116)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(32)..string.char(82)..string.char(97)..string.char(121)..string.char(102)..string.char(105)..string.char(101)..string.char(108)..string.char(100),
+   Callback = function()
+      local _0x3f4a5b = _0x1a2b3c.Theme[_0x0c1d2e]
+      if _0x3f4a5b then
+         local _0x6c7d8e9f, _0x0a1b2c3d = pcall(function()
+            _0x4d5e6f:ModifyTheme(_0x3f4a5b)
+         end)
+         if _0x6c7d8e9f then
+            _0x1a2b3c:Notify({
+               Title = string.char(84)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(32)..string.char(97)..string.char(112)..string.char(112)..string.char(108)..string.char(105)..string.char(113)..string.char(117)..string.char(233),
+               Content = table.concat({string.char(84), string.char(104), string.char(232), string.char(109), string.char(101), string.char(32), string.char(39)}) .. _0x0c1d2e .. table.concat({string.char(39), string.char(32), string.char(97), string.char(112), string.char(112), string.char(108), string.char(105), string.char(113), string.char(117), string.char(233), string.char(46)}),
+               Duration = 2,
+               Image = 4483362458
+            })
+         else
+            _0x1a2b3c:Notify({
+               Title = string.char(201)..string.char(99)..string.char(104)..string.char(101)..string.char(99),
+               Content = table.concat({string.char(69), string.char(114), string.char(114), string.char(101), string.char(117), string.char(114), string.char(32), string.char(58), string.char(32)}) .. tostring(_0x0a1b2c3d),
+               Duration = 3,
+               Image = 4483362458
+            })
+         end
+      else
+         _0x1a2b3c:Notify({
+            Title = string.char(201)..string.char(99)..string.char(104)..string.char(101)..string.char(99),
+            Content = string.char(84)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(32)..string.char(105)..string.char(110)..string.char(118)..string.char(97)..string.char(108)..string.char(105)..string.char(100)..string.char(101)..string.char(46),
+            Duration = 3,
+            Image = 4483362458
+         })
+      end
+      _0xdeadbeef = _0xdeadbeef + 1
+   end
+})
+
+_0x2c3d4e:CreateButton({
+   Name = string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101)..string.char(32)..string.char(116)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(115)..string.char(32)..string.char(40)..string.char(115)..string.char(116)..string.char(97)..string.char(114)..string.char(116)..string.char(47)..string.char(115)..string.char(116)..string.char(111)..string.char(112)..string.char(41),
+   Callback = function()
+      local _0x4b5c6d = string.char(84)..string.char(104)..string.char(101)..string.char(109)..string.char(101)..string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101)..string.char(114)..string.char(82)..string.char(117)..string.char(110)..string.char(110)..string.char(105)..string.char(110)..string.char(103)
+      if _G[_0x4b5c6d] then
+         _G[_0x4b5c6d] = false
+         _0x1a2b3c:Notify({
+            Title = string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101),
+            Content = string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101)..string.char(32)..string.char(100)..string.char(101)..string.char(32)..string.char(116)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(115)..string.char(32)..string.char(97)..string.char(114)..string.char(114)..string.char(234)..string.char(116)..string.char(233)..string.char(46),
+            Duration = 2,
+            Image = 4483362458
+         })
+         return
+      end
+      _G[_0x4b5c6d] = true
+      _0x1a2b3c:Notify({
+         Title = string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101),
+         Content = string.char(67)..string.char(121)..string.char(99)..string.char(108)..string.char(101)..string.char(32)..string.char(100)..string.char(101)..string.char(32)..string.char(116)..string.char(104)..string.char(232)..string.char(109)..string.char(101)..string.char(115)..string.char(32)..string.char(108)..string.char(97)..string.char(110)..string.char(99)..string.char(233)..string.char(46),
+         Duration = 2,
+         Image = 4483362458
+      })
+      task.spawn(function()
+         local _0x2d3e4f = 1
+         while _G[_0x4b5c6d] do
+            local _0x5d6e7f = _0x7e8f9a[_0x2d3e4f]
+            local _0x3f4a5b = _0x1a2b3c.Theme[_0x5d6e7f]
+            if _0x3f4a5b then
+               local _0x8a9b0c, _0x1c2d3e = pcall(function()
+                  _0x4d5e6f:ModifyTheme(_0x3f4a5b)
+               end)
+               if _0x8a9b0c then
+                  pcall(function()
+                     _0x1a2b3c:Notify({ Title = string.char(84)..string.char(104)..string.char(232)..string.char(109)..string.char(101), Content = tostring(_0x5d6e7f), Duration = 1, Image = 4483362458 })
+                  end)
+               else
+                  pcall(function()
+                     _0x1a2b3c:Notify({ Title = string.char(69)..string.char(114)..string.char(114)..string.char(101)..string.char(117)..string.char(114), Content = table.concat({string.char(201), string.char(99), string.char(104), string.char(101), string.char(99), string.char(32), string.char(97), string.char(112), string.char(112), string.char(108), string.char(105), string.char(99), string.char(97), string.char(116), string.char(105), string.char(111), string.char(110), string.char(32), string.char(116), string.char(104), string.char(232), string.char(109), string.char(101), string.char(32), string.char(58), string.char(32)}) .. tostring(_0x1c2d3e), Duration = 1, Image = 4483362458 })
+                  end)
+               end
+            end
+            _0x2d3e4f = _0x2d3e4f + 1
+            if _0x2d3e4f > #_0x7e8f9a then _0x2d3e4f = 1 end
+            wait(2)
+         end
+      end)
+   end
+})
+
+_0x1a2b3c:LoadConfiguration()
